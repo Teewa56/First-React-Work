@@ -1,9 +1,10 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 import "./App.css";
-import Navbar from "./navbar";
-import Button from "./button";
-import Vehicle from "./example";
+import Navbar from "./irrelevent/navbar";
+import Button from "./irrelevent/button";
+import Vehicle from "./irrelevent/example";
+import Form from "./irrelevent/form";
 
 
 function Header(props) {
@@ -37,6 +38,7 @@ function App() {
       </div>
       <Button />
       <Vehicle />
+      <Form />
     </div>
   );
 }
